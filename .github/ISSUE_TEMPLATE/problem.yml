@@ -1,0 +1,43 @@
+name: Report a problem
+description: The vest doesn't show, looks wrong, or the game crashes
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: Any message you see on screen helps too.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Your SkullVest.log
+      description: Drag the file mods\SkullVest.log into this box. Copy it right after the problem, because the game writes a new one at every start.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      placeholder: 1.0.1
+    validations:
+      required: true
+  - type: input
+    id: layer
+    attributes:
+      label: What do you run the game with?
+      placeholder: VODKA 0.8.1
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods, and your ViceHook and vicerpf_mods versions
+    validations:
+      required: false
+  - type: textarea
+    id: crash
+    attributes:
+      label: If the game crashed, drag crashes.log here too
+    validations:
+      required: false
