@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+- Fixed: the mod did nothing, without any message or log, when it was loaded before ViceHook (for example from a second mods folder). It now waits for ViceHook and then starts.
+- Looks in more of the game's memory when something is missing, and still works if another mod has changed the vest model's fit data.
+- The log says much more when something is missing, and the log of the run before is kept as `SkullVest.previous.log`.
+
 ## 1.0.1
 
 - The vest's data is now found wherever the game has it in memory. 1.0.0 only looked in part of it, so on some PCs the vest may never have shown up.

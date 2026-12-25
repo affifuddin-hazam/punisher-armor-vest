@@ -33,12 +33,12 @@ A black armour vest with a worn white skull for Jason, in GTA VI on PC. Pick it 
 
 ## Install
 
-1. Copy what's in the zip's `mods` folder (`SkullVest.asi` and the `SkullVest` folder) into your layer's `mods` folder, next to `ViceHook.dll` and `vicerpf_mods.dll`.
+1. Copy what's in the zip's `mods` folder (`SkullVest.asi` and the `SkullVest` folder) into your layer's `mods` folder: **the same folder that has `ViceHook.dll` and `vicerpf_mods.dll` in it**. If your launcher uses two mods folders, take the one with those two files.
 2. Run `SkullVestSetup.exe` in the `SkullVest` folder, once.
 3. Start the game and play as Jason. A few seconds after your save has loaded, a message says the vest was added.
 4. Open the weapon wheel, go to **Items**, and pick the skull vest in the vest spot.
 
-**Updating from 1.0.0:** replace `SkullVest.asi` and restart the game. You don't need to run the setup again.
+**Updating from an older version:** replace `SkullVest.asi` and restart the game. You don't need to run the setup again.
 
 ## If it doesn't work
 
@@ -49,7 +49,7 @@ A black armour vest with a worn white skull for Jason, in GTA VI on PC. Pick it 
 | this game version isn't supported | The mod is made for 1.0.2.1 only |
 | still looking for the game's clothing data | If the vest stays away, send your log |
 
-Still stuck, or no message at all? **[Report it here](../../issues/new/choose)** and attach your whole `mods\SkullVest.log`. The game writes a new log at every start, so copy the file right after the problem, before you start the game again.
+Still stuck, or no message at all? **[Report it here](../../issues/new/choose)** and attach your whole `mods\SkullVest.log`. Its first lines say which version ran: if that isn't the newest one, the new file is in the wrong folder. No `SkullVest.log` at all means the mod was never loaded.
 
 ## Remove
 
