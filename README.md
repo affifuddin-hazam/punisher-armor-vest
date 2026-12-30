@@ -21,13 +21,14 @@ A black armour vest with a worn white skull for Jason, in GTA VI on PC. Pick it 
 
 - An extra option in the item wheel's vest spot, with its own skull picture
 - At zero armour it comes off, but it stays in the item wheel and you can put it on again
+- The vest spot shows every vest Jason owns, so if he has them all you will see eight choices
 - No keys used
 - An add-on: no game archive is changed or replaced, and the game's own vests stay as they are
 - No game files in the download: a small setup makes the vest's models from your own copy of the game
 
 ## You need
 
-- GTA VI 1.0.2.1 on PC, through VODKA or larp
+- GTA VI 1.0.2.1 on PC, through VODKA, larp or Tequila
 - [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) 0.10 or newer
 - [vicerpf's mod loader](https://github.com/0x000NULL/vicerpf-modloader/releases/latest) (`vicerpf_mods.dll`) 0.2.5 or newer
 
@@ -48,6 +49,7 @@ A black armour vest with a worn white skull for Jason, in GTA VI on PC. Pick it 
 | its model files aren't loaded | Run `SkullVestSetup.exe`, then restart the game |
 | this game version isn't supported | The mod is made for 1.0.2.1 only |
 | still looking for the game's clothing data | If the vest stays away, send your log |
+| what Jason owns can't be read, or: owns more than the mod can look through | Update to 1.0.3. If it still shows, send your log: it says why |
 
 Still stuck, or no message at all? **[Report it here](../../issues/new/choose)** and attach your whole `mods\SkullVest.log`. Its first lines say which version ran: if that isn't the newest one, the new file is in the wrong folder. No `SkullVest.log` at all means the mod was never loaded.
 

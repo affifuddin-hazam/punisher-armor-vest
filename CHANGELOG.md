@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.3
+
+- Fixed: the mod now works when Jason and Lucia own 6,000 things or more. Before, it stopped with "what Jason owns can't be read".
+- Fixed: with more than 4,096 things in one wardrobe, the mod could miss the vest he already has and try to give him another at every load.
+- Fixed: in Tequila's native mode the item wheel shows the skull picture, not the game's green one.
+- The log says how many things he owns, and why they can't be read if that still happens.
+
 ## 1.0.2
 
 - Fixed: the mod did nothing, without any message or log, when it was loaded before ViceHook (for example from a second mods folder). It now waits for ViceHook and then starts.
