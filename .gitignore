@@ -1,0 +1,4 @@
+target/
+# made from the game's own files: never in this repo
+source/plugin/art/*.bin
+source/setup/src/vest.recipe

@@ -1,0 +1,16 @@
+[package]
+name = "skull-vest-setup"
+version = "1.0.0"
+edition = "2021"
+publish = false
+[[bin]]
+name = "SkullVestSetup"
+path = "src/main.rs"
+[dependencies]
+vicerpf-core = { git = "https://github.com/0x000NULL/vicerpf", rev = "25baedfb13955a5d51aba3861681cb6bc9d1a744" }
+anyhow = "1"
+flate2 = "1"
+sha2 = "0.10.9"
+[profile.release]
+strip = true
+panic = "abort"

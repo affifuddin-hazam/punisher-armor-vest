@@ -57,6 +57,10 @@ Still stuck, or no message at all? **[Report it here](../../issues/new/choose)**
 
 Delete `SkullVest.asi`, the `SkullVest` folder and `loose\SkullVest` from your `mods` folder. In a save made with the mod, Jason keeps the extra vest as a second ordinary black one.
 
+## Source
+
+The code of the plugin and the setup is in [source](source). The data made from the game's own models and pictures is not in it.
+
 ## Credits
 
 ViceHook, vicerpf and its mod loader, Kerosene (dressing code), gta6master (native tables). Licences are in [NOTICE.txt](NOTICE.txt).
